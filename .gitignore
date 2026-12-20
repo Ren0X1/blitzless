@@ -1,0 +1,14 @@
+# Datos descargados de la API (miles de partidas, se regeneran)
+datos/
+
+# Claves y configuracion local
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Herramientas
+.claude/
